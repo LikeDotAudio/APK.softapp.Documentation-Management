@@ -1,0 +1,12 @@
+{
+  "id": "Datasheets",
+  "name": "Datasheets",
+  "icon": "📇",
+  "group": "Pipeline",
+  "subGroup": "01 · Event",
+  "kind": "frames",
+  "class": "execution",
+  "description": "EVENT: DATASHEETS — the intake lane where other people's reference material becomes something you can use. Four members, each one a corpus plus the page that reads it: the schematic-symbol proposal, the machinist's calculators, 2,067 microphone datasheets, and the scraper that fetches the pages the others are built from. Membership has a test: you are here if your source is somebody else's document.",
+  "topic": "APK.audio/Gui/Display/Datasheets",
+  "autostart": false
+}
