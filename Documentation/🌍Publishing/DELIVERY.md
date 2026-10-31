@@ -1,0 +1,12 @@
+# Delivery — Documentation Management
+
+← [Wiki home](../README.md)
+
+- **Repository**: `https://github.com/LikeDotAudio/APK.softapp.Documentation-Management.git`, nested in
+  MANAGEMENT.DataMigration at `Documentation Management/`.
+- **Build**: none. **Lands**: as a listed card in the OS Launch Pad (through WEB.OsApi's project walk).
+- **Tested**: `python3 -m json.tool display.json` (valid JSON); `.apk.scripts/smoke.py` checks that HEAD is pushed.
+
+## Delivered from the 2026-10-30 audit
+
+- **CC-06 wiki (from the SDK/contracts audit)** — the repository had no wiki; `Documentation/` lanes added by `.apk.scripts/wiki.py`, with this delivery page, principles, architecture, an audit and a root README.
