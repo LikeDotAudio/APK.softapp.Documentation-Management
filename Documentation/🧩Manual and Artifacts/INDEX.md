@@ -8,4 +8,5 @@ How to use it and how it is built.
 | Page | What |
 |---|---|
 | [ARCHITECTURE.md](ARCHITECTURE.md) | Architecture — Documentation Management |
+| [SMOKE.md](SMOKE.md) | Smoke test — Documentation Management |
 <!-- /wiki:index -->
