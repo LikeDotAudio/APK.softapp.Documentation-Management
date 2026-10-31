@@ -4,12 +4,12 @@ Is `Documentation Management` deployed? Written by `.apk.scripts/smoke.py` from 
 
 ← [Wiki home](../README.md)
 
-**❌ FAIL** — 0/1 checks, since 2026-10-30 22:43 EDT
+**✅ PASS** — 1/1 checks, since 2026-10-31 11:15 EDT
 
 | Check | Target | Result | Detail |
 |---|---|---|---|
-| pushed | [APK.softapp.Documentation-Management](https://github.com/LikeDotAudio/APK.softapp.Documentation-Management.git) | ❌ | 1 commit(s) not pushed |
+| pushed | [APK.softapp.Documentation-Management](https://github.com/LikeDotAudio/APK.softapp.Documentation-Management.git) | ✅ | HEAD is on origin |
 
 Re-run: `python3 .apk.scripts/smoke.py PODS/POD.THIN/Softapps/MANAGEMENT_AND_UTILITIES/MANAGEMENT.DataMigration/Documentation Management`
 
-<!-- smoke:sig e8b7161bbb3a since 2026-10-30 22:43 EDT -->
+<!-- smoke:sig 3b72e27806d4 since 2026-10-31 11:15 EDT -->
