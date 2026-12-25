@@ -4,7 +4,7 @@ This manual uses Simplified Technical English.
 
 ## Purpose
 
-This repository is one launcher card. The card is named "Datasheets". It groups the intake lane for reference material from other people.
+This repository is one launcher card. The name of the card is "Datasheets". It groups the intake lane for reference material from other people.
 
 ## Before you start
 
